@@ -1,0 +1,20 @@
+{
+  "name": "pyion2json",
+  "package": "pyion2json",
+  "version": "1.0.0",
+  "title": "مكتبة pyion2json — مكتبة pyion2json للغة APL للغة APL",
+  "description": "مكتبة pyion2json للغة APL. كلمات عربية للغة APL تلف حزمة pyion2json.",
+  "entry": "pyion2json_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyion2json"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyion2json"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyion2json"
+}
