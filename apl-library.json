@@ -3,7 +3,7 @@
  "package": "pyion2json",
  "version": "1.0.0",
  "title": "مكتبة pyion2json للغة APL",
- "description": "مكتبة pyion2json للغة APL. كلمات عربية للغة APL تلف حزمة pyion2json.",
+ "description": "تحويل مستندات Amazon Ion إلى JSON بأسماء عربية: المؤشّرات والتحويل.",
  "entry": "pyion2json_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
