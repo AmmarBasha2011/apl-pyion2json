@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pyion2json للغة APL
 
 مكتبة pyion2json للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyion2json`.
